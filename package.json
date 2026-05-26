@@ -1,0 +1,17 @@
+{
+  "name": "gesture-file-manager",
+  "version": "1.0.0",
+  "description": "Electron + Rust 桌面手势文件管理器",
+  "main": "src/main.js",
+  "scripts": {
+    "build:rust": "cargo build --release",
+    "start": "npm run build:rust && electron .",
+    "dev": "electron ."
+  },
+  "dependencies": {
+    "koffi": "^2.15.0"
+  },
+  "devDependencies": {
+    "electron": "^33.0.0"
+  }
+}

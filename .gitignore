@@ -1,0 +1,25 @@
+node_modules/
+dist/
+target/
+
+# Rust build artifacts
+rust/target/
+Cargo.lock
+
+# Electron
+out/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+
+# User config
+config.json
